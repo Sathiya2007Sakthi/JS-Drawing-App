@@ -23,11 +23,36 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Drawing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>JavaScript Drawing Application</h2>
 
+  <div class="controls">
+    <label for="shape">Shape:</label>
+    <select id="shape">
+  <option value="freehand">Freehand</option>
+  <option value="line">Line</option>
+  <option value="rectangle">Rectangle</option>
+  <option value="circle">Circle</option>
+</select>
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <canvas id="canvas" width="700" height="450"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
 ## OUTPUT
 
-
+![alt text]({C66C3A4E-1FB9-4C96-991F-5579EF9A128E}.png)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
